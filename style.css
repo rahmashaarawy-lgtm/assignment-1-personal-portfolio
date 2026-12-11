@@ -1,0 +1,166 @@
+*{
+    box-sizing: border-box;
+    
+}
+
+.clear-fix{ clear:both;
+
+}
+
+body {
+    background-color:#f4f7fb;
+    
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+
+#card-section  .card {
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    background-color: #18487B;
+    border-radius: 20px;
+    padding-top: 7px;
+}
+#card-section .button button{
+     text-align: center;
+     background-color:rgba(24, 72, 123, 0.37);
+     color: white;
+     margin-right: 10px;
+     padding: 10px ;
+     border-radius: 10px;
+     font-size: 15px;
+     margin-bottom: 10px;
+
+}
+
+#about-section .card2 {
+
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px 10px 10px 10px ;
+    margin-top: 25px;
+    
+    
+}
+#about-section .card2 img {
+       width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    float: left;
+    margin: 0 10px 20px 10px;
+
+    }
+#about-section .card2 p {
+    margin-bottom: 10px;
+}
+#about-section .card2 button{
+
+     text-align: center;
+     background-color:#0B65AD;
+     color: white;
+     margin: 10px 10px;
+     padding: 15px 20px ;
+     border-radius: 10px;
+     font-size: 15px;
+border-color: rgba(255, 255, 255, 0);
+    }
+
+#skill-section .card3{
+    background-color: white;
+    border-radius: 20px;
+    margin-top:  20px;
+    padding:5px 20px;
+}
+
+#skill-section .skill1{
+    float: left;
+    border-radius: 10px;
+    background-color: #FAFCFF;
+margin-left: 20px;
+padding: 10px;
+border: 2px solid #EBF3FE;
+font-size: 12px;
+width: 20%;
+
+}
+#skill-section .skill1 p {
+    font-size: 15px;
+}
+
+#Experience-section .card4{
+ background-color: white;
+    border-radius: 20px;
+    margin-top:  20px ;
+    padding:5px 30px;
+   
+
+
+}
+#Experience-section .experience1 {
+ border-left: 5px solid #0B65AD;
+     border-radius: 20px;
+     background-color: #F8FAFC;
+     padding: 10px 0;
+     margin-bottom: 15px;
+
+}
+
+
+#Experience-section .card4 img{
+    width: 6%;
+    float: left;
+    border-radius: 20%;
+    border: #0B65AD solid 2px;
+    margin:  15px 10px 0 10px;
+}
+#Experience-section .card4 p{
+   padding-left: 15px;
+}
+
+#contact-section .card5{
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px 0 15px 20px;
+    margin-top: 20px;
+    background-color: #18487B;
+    color: white;
+}
+#contact-section .button button {
+     text-align: center;
+     background-color:#305B88;
+     color: white;
+     margin-right: 10px;
+     padding: 10px ;
+     border-radius: 10px;
+     font-size: 15px;
+     margin-bottom: 10px;
+     border:  rgba(255, 255, 255, 0) ;
+}
+#final-section .card6{
+background-color: #09203f;
+color: white;
+text-align: center;
+border-radius: 10px;
+padding: 10px 0 10px 0;
+margin-top: 10px;
+font-size: medium;
+}
+.blue-title{
+    color:#1E4979;
+    
+}
+.blue-title2{
+    color: #136BB1;
+}
+hr {
+    border: none;
+    height: 1px;
+    background-color:#2a619fc1;
+    margin: 15px;
+}
+.light-blue{
+    color: #4d9cdc;
+}
